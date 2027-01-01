@@ -1,5 +1,5 @@
 +++
-title = "Jayam kodukkum Jayanthy / ஜயம் கொடுக்கும் ஜயந்தி."
+title = "Jayam kodukkum Jayanthy / जयम् कॊडुक्कुम् जयन्दि।"
 unicode_script = "devanagari"
 +++
 

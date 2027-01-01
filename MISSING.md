@@ -37,7 +37,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `smu5KIjRgUI` | - | 6:21 | [Varuthamum Thelivum - Srimad Ramayana Paadangal](https://www.youtube.com/watch?v=smu5KIjRgUI) — available=[ta]
 - [ ] `drTKMITmtF4` | - | 4:33 | [Uravum Pagaiyum - Srimad Ramayana Paadangal](https://www.youtube.com/watch?v=drTKMITmtF4) — available=[ta]
 - [ ] `VAKtPRZCYaE` | - | 4:22 | [Kusalam Prashnam - Srimad Ramayana Paadangal](https://www.youtube.com/watch?v=VAKtPRZCYaE) — available=[ta]
-- [ ] `jYF94ksX3Q0` | - | 9:42 | [நாவல்பாக்கம் ஸ்ரீ உ வே யஜ்ஞவராஹ தாதார்ய மஹாதேசிகன்  வைபவம்](https://www.youtube.com/watch?v=jYF94ksX3Q0) — available=[ta]
+- [ ] `jYF94ksX3Q0` | - | 9:42 | [नावल्बाक्कम् श्री उ वे यज्ञवराह तादार्य महादेशिगऩ्  वैबवम्](https://www.youtube.com/watch?v=jYF94ksX3Q0) — available=[ta]
 - [ ] `BN8-D3MHfwY` | - | 4:21 | [August 8, 2026](https://www.youtube.com/watch?v=BN8-D3MHfwY) — available=[en]
 - [ ] `6yT8Q4WQLrQ` | - | 46:33 | [श्री विष्णु धर्म उपन्यासः Sri Vishnu Dharmam Upanyasam - Sri.U.Ve. Navalpakkam Vasudevachariar Swamy](https://www.youtube.com/watch?v=6yT8Q4WQLrQ) — available=[hi]
 - [ ] `9zJmA7yzcRA` | - | 0:32 | [Sri Sureshvaracharya Puraskruti Award to Navalpakkam U Ve Vasudevachariar Swamy](https://www.youtube.com/watch?v=9zJmA7yzcRA) — available=[te]
@@ -50,9 +50,9 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `0tuWhcA4OMs` | - | 18:08 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=0tuWhcA4OMs) — available=[kn]
 - [ ] `l3NYhAWt3UM` | - | 12:18 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=l3NYhAWt3UM) — available=[kn]
 - [ ] `XTqoHqAU7xA` | - | 32:44 | [1200th Thiru Nakshathram | Natthayanam Natthamuni](https://www.youtube.com/watch?v=XTqoHqAU7xA) — available=[kn]
-- [ ] `UL7Wb4ZEzWk` | - | 0:59 | [ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam](https://www.youtube.com/watch?v=UL7Wb4ZEzWk) — available=[en]
-- [ ] `_VPTrXpbj04` | - | 5:48 | [ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam](https://www.youtube.com/watch?v=_VPTrXpbj04) — available=[en]
-- [ ] `DFOznIpIolk` | - | 0:59 | [ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam](https://www.youtube.com/watch?v=DFOznIpIolk) — available=[en]
+- [ ] `UL7Wb4ZEzWk` | - | 0:59 | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=UL7Wb4ZEzWk) — available=[en]
+- [ ] `_VPTrXpbj04` | - | 5:48 | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=_VPTrXpbj04) — available=[en]
+- [ ] `DFOznIpIolk` | - | 0:59 | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=DFOznIpIolk) — available=[en]
 - [ ] `rNpIULZnqnc` | - | - | [Day 16: NayaganaiNinra Svapadesa Upanyasam https://youtu.be/Rnw89EZGv6I?si=J4-GqKqeGln1oLGP](https://www.youtube.com/watch?v=rNpIULZnqnc) — available=[ta]
 - [ ] `ijZY87_7Pyc` | - | - | [Wedding buzz, Sri Goda Gunaanubhavam,  by Navalpakkam Sri U.Ve Vasudevachariar Swamy](https://www.youtube.com/watch?v=ijZY87_7Pyc) — available=[ta]
 - [ ] `ykJNwcNvrnc` | - | - | [Yelle illankiliye Thiruppavai Svapadesa Upanyasam https://youtu.be/N-q6akZYzR0?si=Ktpj1RPlgVmxkeoy](https://www.youtube.com/watch?v=ykJNwcNvrnc) — available=[ta]
@@ -121,7 +121,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 ## Not fetched (66)
 
-- [ ] `3d2hhz6hBrw` | - | - | [Thirukkaarthikai Deepotsavam / திருக்கார்த்திகை தீபோத்ஸவம்..](https://www.youtube.com/watch?v=3d2hhz6hBrw) — Raw caption JSON not fetched
+- [ ] `3d2hhz6hBrw` | - | - | [Thirukkaarthikai Deepotsavam / तिरुक्कार्त्तिगै तीबोत्सवम्॥](https://www.youtube.com/watch?v=3d2hhz6hBrw) — Raw caption JSON not fetched
 - [ ] `3FYVWLfAjLY` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=3FYVWLfAjLY) — Raw caption JSON not fetched
 - [ ] `y-O2v6lw6jo` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=y-O2v6lw6jo) — Raw caption JSON not fetched
 - [ ] `2-IEsbOn0D8` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=2-IEsbOn0D8) — Raw caption JSON not fetched
@@ -133,8 +133,8 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `Dy8BoQMx0G0` | - | - | [Desika Upamanangal- Part 1-Bhagavad Anubhavam- Archavatara Anubhavam - Varnanam](https://www.youtube.com/watch?v=Dy8BoQMx0G0) — Raw caption JSON not fetched
 - [ ] `bLx-7nCWzo8` | - | - | [Kuliraruvi Thiruvaimozhi](https://www.youtube.com/watch?v=bLx-7nCWzo8) — Raw caption JSON not fetched
 - [ ] `_9Eq7JCTaRs` | - | - | [Devaguru60](https://www.youtube.com/watch?v=_9Eq7JCTaRs) — Raw caption JSON not fetched
-- [ ] `UZnS2BgdcPM` | - | - | [ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam](https://www.youtube.com/watch?v=UZnS2BgdcPM) — Raw caption JSON not fetched
-- [ ] `K1zcrkknF6o` | - | - | [ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam](https://www.youtube.com/watch?v=K1zcrkknF6o) — Raw caption JSON not fetched
+- [ ] `UZnS2BgdcPM` | - | - | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=UZnS2BgdcPM) — Raw caption JSON not fetched
+- [ ] `K1zcrkknF6o` | - | - | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=K1zcrkknF6o) — Raw caption JSON not fetched
 - [ ] `hXcQdnLbrmM` | - | - | [Stotra Ratnam - Aakinchanyam](https://www.youtube.com/watch?v=hXcQdnLbrmM) — Raw caption JSON not fetched
 - [ ] `WCAMtiwM5Y4` | - | - | [Purusha Suktam](https://www.youtube.com/watch?v=WCAMtiwM5Y4) — Raw caption JSON not fetched
 - [ ] `DzY0OCFHOI8` | - | - | [Atmavin Kannadi](https://www.youtube.com/watch?v=DzY0OCFHOI8) — Raw caption JSON not fetched
@@ -194,7 +194,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 ## Transcripts disabled on YouTube (3)
 
-- [ ] `oaVYJ315g_s` | - | 1:17:46 | [Ahalya saapa Vimochanam / அஹல்யா சாப விமோசனம்..](https://www.youtube.com/watch?v=oaVYJ315g_s) — TranscriptsDisabled
+- [ ] `oaVYJ315g_s` | - | 1:17:46 | [Ahalya saapa Vimochanam / अहल्या साब विमोचनम्॥](https://www.youtube.com/watch?v=oaVYJ315g_s) — TranscriptsDisabled
 - [ ] `F1TQNeun5M4` | - | - | [Navalpakkam Sri U Ve Varadacharyar Swamy Shatamana Utsavam](https://www.youtube.com/watch?v=F1TQNeun5M4) — TranscriptsDisabled
 - [ ] `F-taRa-_GwU` | - | - | [Brahmanam Parayanam -Navalpakkam Sri U Ve Varadacharyar Swamy Shatamanam](https://www.youtube.com/watch?v=F-taRa-_GwU) — TranscriptsDisabled
 

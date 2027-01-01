@@ -1,5 +1,5 @@
 +++
-title = "12 ஸ்ரீ கோதா குணானுபவம் - ஸ்ரீ கோதா திருநாமம் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "12 श्री कोदा कुणाऩुबवम् - श्री कोदा तिरुनामम् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

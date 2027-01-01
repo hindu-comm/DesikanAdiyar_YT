@@ -1,5 +1,5 @@
 +++
-title = "Thirumantra Vaibhavam                                               திரு மந்திர வைபவம்"
+title = "Thirumantra Vaibhavam                                               तिरु मन्दिर वैबवम्"
 unicode_script = "devanagari"
 +++
 

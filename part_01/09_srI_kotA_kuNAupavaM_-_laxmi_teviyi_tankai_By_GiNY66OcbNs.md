@@ -1,5 +1,5 @@
 +++
-title = "09 ஸ்ரீ கோதா குணானுபவம் - லக்ஷ்மி தேவியின் தங்கை By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "09 श्री कोदा कुणाऩुबवम् - लक्ष्मि तेवियिऩ् तङ्गै By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "25 ஸ்ரீ கோதா குணானுபவம் - நாயகனை ஆண்டாள் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "25 श्री कोदा कुणाऩुबवम् - नायगऩै आण्डाळ् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

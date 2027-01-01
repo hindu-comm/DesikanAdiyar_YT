@@ -1,5 +1,5 @@
 +++
-title = "Desika Prabanda Sevakalam (Kanchi) - உண்மை விளக்கம்"
+title = "Desika Prabanda Sevakalam (Kanchi) - उण्मै विळक्कम्"
 unicode_script = "devanagari"
 +++
 

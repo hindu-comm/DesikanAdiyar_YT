@@ -1,5 +1,5 @@
 +++
-title = "2. Mahad Vamsam -  திருவேங்கடவன் அவதாரம்  by Navalpakkam U Ve Vasudevacharyar Swamy"
+title = "2. Mahad Vamsam -  तिरुवेङ्गडवऩ् अवतारम्  by Navalpakkam U Ve Vasudevacharyar Swamy"
 unicode_script = "devanagari"
 +++
 

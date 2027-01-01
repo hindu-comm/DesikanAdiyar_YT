@@ -1,5 +1,5 @@
 +++
-title = "19 ஸ்ரீ கோதா குணானுபவம் - ஆண்டாள் மாலையில் சர்வகந்தம் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "19 श्री कोदा कुणाऩुबवम् - आण्डाळ् मालैयिल् सर्वगन्दम् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "24 ஸ்ரீ கோதா குணானுபவம் - ஆண்டாள் புருஷகாரம் பதவி By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "24 श्री कोदा कुणाऩुबवम् - आण्डाळ् पुरुषकारम् पदवि By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

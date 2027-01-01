@@ -1,5 +1,5 @@
 +++
-title = "04 ஸ்ரீ கோதா குணானுபவம்  - பேச வைக்கும் நாச்சியார் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "04 श्री कोदा कुणाऩुबवम्  - पेस वैक्कुम् नाच्चियार् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

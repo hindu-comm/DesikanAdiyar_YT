@@ -1,5 +1,5 @@
 +++
-title = "3. Mahad Vamsam - அஜாத சத்ரு by Navalpakkam Sri.U.Ve Vasudevacharyar Swamy"
+title = "3. Mahad Vamsam - अजाद सत्रु by Navalpakkam Sri.U.Ve Vasudevacharyar Swamy"
 unicode_script = "devanagari"
 +++
 

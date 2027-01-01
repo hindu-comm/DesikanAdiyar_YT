@@ -1,5 +1,5 @@
 +++
-title = "Kannanum Vennaiyum /  கண்ணனும் வெண்ணையும்"
+title = "Kannanum Vennaiyum /  कण्णऩुम् वॆण्णैयुम्"
 unicode_script = "devanagari"
 +++
 

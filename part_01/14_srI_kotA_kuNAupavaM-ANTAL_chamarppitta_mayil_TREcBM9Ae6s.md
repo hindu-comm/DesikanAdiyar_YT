@@ -1,5 +1,5 @@
 +++
-title = "14 ஸ்ரீ கோதா குணானுபவம்-ஆண்டாள் சமர்ப்பித்த மயில் தோகை By Navalpakkam Sri.U.Ve.Vasudevachariar Swamy"
+title = "14 श्री कोदा कुणाऩुबवम्-आण्डाळ् समर्प्पित्त मयिल् तोगै By Navalpakkam Sri.U.Ve.Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "ஸ்ரீ தேவகுரு – 60 | ஸிஷ்யர்கள் அனுபவம் | Sishyas Anubhavam"
+title = "श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam"
 unicode_script = "devanagari"
 +++
 

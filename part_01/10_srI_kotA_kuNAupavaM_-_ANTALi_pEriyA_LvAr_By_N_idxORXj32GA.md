@@ -1,5 +1,5 @@
 +++
-title = "10 ஸ்ரீ கோதா குணானுபவம் - ஆண்டாளின் பெரியாழ்வார் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "10 श्री कोदा कुणाऩुबवम् - आण्डाळिऩ् पॆरियाऴ्वार् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

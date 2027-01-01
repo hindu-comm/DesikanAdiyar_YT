@@ -1,5 +1,5 @@
 +++
-title = "1. Mahad Vamsam - கால சர்ப்பம்  by Navalpakkam U Ve Yajnavaraha Tatacharya Swamy"
+title = "1. Mahad Vamsam - काल सर्प्पम्  by Navalpakkam U Ve Yajnavaraha Tatacharya Swamy"
 unicode_script = "devanagari"
 +++
 

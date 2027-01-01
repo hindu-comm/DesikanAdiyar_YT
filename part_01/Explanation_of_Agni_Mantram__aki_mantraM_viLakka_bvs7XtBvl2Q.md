@@ -1,5 +1,5 @@
 +++
-title = "Explanation of Agni Mantram/அக்னி மந்த்ரம் விளக்கம்"
+title = "Explanation of Agni Mantram/अक्ऩि मन्त्रम् विळक्कम्"
 unicode_script = "devanagari"
 +++
 

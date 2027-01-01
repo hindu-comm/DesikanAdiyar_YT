@@ -1,5 +1,5 @@
 +++
-title = "16 ஸ்ரீ கோதா குணானுபவம்- ஆண்டாள் svayamvara மங்கள இசை By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "16 श्री कोदा कुणाऩुबवम्- आण्डाळ् svayamvara मङ्गळ इसै By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

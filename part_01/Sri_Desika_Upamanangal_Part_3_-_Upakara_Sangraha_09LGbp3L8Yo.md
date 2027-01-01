@@ -1,5 +1,5 @@
 +++
-title = "Sri Desika Upamanangal Part 3 - Upakara Sangraham -அவனது இன்னருள்"
+title = "Sri Desika Upamanangal Part 3 - Upakara Sangraham -अवऩदु इऩ्ऩरुळ्"
 unicode_script = "devanagari"
 +++
 

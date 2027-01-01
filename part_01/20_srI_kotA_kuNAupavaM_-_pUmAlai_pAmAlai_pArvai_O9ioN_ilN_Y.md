@@ -1,5 +1,5 @@
 +++
-title = "20 ஸ்ரீ கோதா குணானுபவம் - பூமாலை, பாமாலை, பார்வை மாலை By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "20 श्री कोदा कुणाऩुबवम् - पूमालै, पामालै, पार्वै मालै By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

@@ -1,5 +1,5 @@
 +++
-title = "லக்ஷ தீப மஹோத்ஸவம் - Laksha Deepa Mahotsavam ( Thiruvanantapuram AnantaPadmanabha Swamy Thirukkovil)"
+title = "लक्ष तीब महोत्सवम् - Laksha Deepa Mahotsavam ( Thiruvanantapuram AnantaPadmanabha Swamy Thirukkovil)"
 unicode_script = "devanagari"
 +++
 

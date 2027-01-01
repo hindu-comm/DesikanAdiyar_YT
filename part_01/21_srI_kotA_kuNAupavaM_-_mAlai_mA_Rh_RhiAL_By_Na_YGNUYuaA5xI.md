@@ -1,5 +1,5 @@
 +++
-title = "21 ஸ்ரீ கோதா குணானுபவம் - மாலை மாற்றினாள் By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "21 श्री कोदा कुणाऩुबवम् - मालै माऱ्ऱिऩाळ् By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 

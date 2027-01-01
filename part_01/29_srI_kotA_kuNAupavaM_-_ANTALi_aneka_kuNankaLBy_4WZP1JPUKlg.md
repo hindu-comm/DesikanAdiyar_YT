@@ -1,5 +1,5 @@
 +++
-title = "29 ஸ்ரீ கோதா குணானுபவம் - ஆண்டாளின் அநேக குணங்கள்By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
+title = "29 श्री कोदा कुणाऩुबवम् - आण्डाळिऩ् अनेक कुणङ्गळ्By Navalpakkam Sri.U.Ve. Vasudevachariar Swamy"
 unicode_script = "devanagari"
 +++
 
