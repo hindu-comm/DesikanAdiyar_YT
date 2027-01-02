@@ -1,6 +1,6 @@
 # Missing Transcripts — DesikanAdiyar talks देशिक-दासाः
 
-Videos/episodes lacking reliable YouTube transcripts (**171** missing out of **527** total; **356** archived).
+Videos/episodes lacking reliable YouTube transcripts (**112** missing out of **527** total; **415** archived).
 Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle/Colab).
 
 - **YouTube:** https://www.youtube.com/@DesikanAdiyar
@@ -10,12 +10,11 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 
 | Reason | Count |
 |---|---:|
-| Misdetected caption language | 101 |
-| Not fetched | 66 |
+| Misdetected caption language | 107 |
 | Too short / stub caption | 1 |
-| Transcripts disabled on YouTube | 3 |
+| Transcripts disabled on YouTube | 4 |
 
-## Misdetected caption language (101)
+## Misdetected caption language (107)
 
 - [ ] `PlnPBwg0p4g` | - | 4:31 | [Upadesam Ketkum Thagudhi - Srimad Ramayana Paadangal](https://www.youtube.com/watch?v=PlnPBwg0p4g) — available=[ta]
 - [ ] `IrH_9LEizC4` | - | 5:11 | [Manni Bhakti  - Srimad Ramayana Paadangal](https://www.youtube.com/watch?v=IrH_9LEizC4) — available=[ta]
@@ -49,6 +48,11 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `AabVRp3T7aI` | - | 4:15 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas.](https://www.youtube.com/watch?v=AabVRp3T7aI) — available=[hi]
 - [ ] `0tuWhcA4OMs` | - | 18:08 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=0tuWhcA4OMs) — available=[kn]
 - [ ] `l3NYhAWt3UM` | - | 12:18 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=l3NYhAWt3UM) — available=[kn]
+- [ ] `y-O2v6lw6jo` | - | 21:51 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=y-O2v6lw6jo) — available=[ml]
+- [ ] `2-IEsbOn0D8` | - | 29:21 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=2-IEsbOn0D8) — available=[hi]
+- [ ] `izL7JpG2xCU` | - | 1:10:12 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=izL7JpG2xCU) — available=[kn]
+- [ ] `ubC9DQtq9Zk` | - | 3:48 | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=ubC9DQtq9Zk) — available=[kn]
+- [ ] `vutkxADS4_A` | - | 1:35 | [Navalpakkam Sri  U Ve Varada Tatayarya Mahadesikan Shatamana Utsavam-Invite 🙏🙏🙏🙏](https://www.youtube.com/watch?v=vutkxADS4_A) — available=[tr]
 - [ ] `XTqoHqAU7xA` | - | 32:44 | [1200th Thiru Nakshathram | Natthayanam Natthamuni](https://www.youtube.com/watch?v=XTqoHqAU7xA) — available=[kn]
 - [ ] `UL7Wb4ZEzWk` | - | 0:59 | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=UL7Wb4ZEzWk) — available=[en]
 - [ ] `_VPTrXpbj04` | - | 5:48 | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=_VPTrXpbj04) — available=[en]
@@ -110,6 +114,7 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `pS4P6BeGjNM` | - | - | [Thiruvaradhanathil Apacharam](https://www.youtube.com/watch?v=pS4P6BeGjNM) — available=[ta]
 - [ ] `aHZ3yPVU6ek` | - | - | [Devanathan Udaram](https://www.youtube.com/watch?v=aHZ3yPVU6ek) — available=[ta]
 - [ ] `Us_LKyYQUEw` | - | - | [Devanathan Prakaasam](https://www.youtube.com/watch?v=Us_LKyYQUEw) — available=[ta]
+- [ ] `jFlfKTg5Z-o` | - | - | [Bhakta Lakshanam](https://www.youtube.com/watch?v=jFlfKTg5Z-o) — available=[kn]
 - [ ] `DAnE-5lTUnk` | - | - | [Sri Sureshvaracharya Puraskruti Award to Navalpakkam Sri U Ve Vasudevachariar Swamy](https://www.youtube.com/watch?v=DAnE-5lTUnk) — available=[hi]
 - [ ] `_HmhYEwOuY0` | - | - | [Sri Sureshvaracharya Puraskruti Award to Navalpakkam U. Ve. Vasudevachariar Swamy](https://www.youtube.com/watch?v=_HmhYEwOuY0) — available=[hi]
 - [ ] `tJqxqnwiQUI` | - | - | [Sree Padmanabha Veda Puraskara Award Navalpakkam Vasudevachar Swami](https://www.youtube.com/watch?v=tJqxqnwiQUI) — available=[ml]
@@ -119,82 +124,14 @@ Queued for future speech-to-text (ASR) transcription (Whisper / Gemini on Kaggle
 - [ ] `qmOmQzxvxrY` | - | - | [Veda Parayanam - Navalpakkam Sri U Ve Varadacharyar Swamy Shatamana Utsavam - 18-10-2025.](https://www.youtube.com/watch?v=qmOmQzxvxrY) — available=[ml]
 - [ ] `WTjVyF4ZU_I` | - | - | [Srirangam Thiruvendipuram U. Ve. Saamam Devanatachaar Swamy  Shathamana Utsavam](https://www.youtube.com/watch?v=WTjVyF4ZU_I) — available=[ar]
 
-## Not fetched (66)
-
-- [ ] `3d2hhz6hBrw` | - | - | [Thirukkaarthikai Deepotsavam / तिरुक्कार्त्तिगै तीबोत्सवम्॥](https://www.youtube.com/watch?v=3d2hhz6hBrw) — Raw caption JSON not fetched
-- [ ] `3FYVWLfAjLY` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=3FYVWLfAjLY) — Raw caption JSON not fetched
-- [ ] `y-O2v6lw6jo` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=y-O2v6lw6jo) — Raw caption JSON not fetched
-- [ ] `2-IEsbOn0D8` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=2-IEsbOn0D8) — Raw caption JSON not fetched
-- [ ] `izL7JpG2xCU` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=izL7JpG2xCU) — Raw caption JSON not fetched
-- [ ] `ubC9DQtq9Zk` | - | - | [Satamana Mahotsavam Celebrations | Sri U.Ve Navalpakkam Varada Tatrya Mahadesikan | Sastra Sadas](https://www.youtube.com/watch?v=ubC9DQtq9Zk) — Raw caption JSON not fetched
-- [ ] `9U0oM_6rz3M` | - | - | [28. Srimad Ramayanam neethigal - by Navalpakkam Sri.U.Ve. Rangarajan Swamy](https://www.youtube.com/watch?v=9U0oM_6rz3M) — Raw caption JSON not fetched
-- [ ] `vutkxADS4_A` | - | - | [Navalpakkam Sri  U Ve Varada Tatayarya Mahadesikan Shatamana Utsavam-Invite 🙏🙏🙏🙏](https://www.youtube.com/watch?v=vutkxADS4_A) — Raw caption JSON not fetched
-- [ ] `HLQPlEzH4Ww` | - | - | [Maha Visvasa Sakshi](https://www.youtube.com/watch?v=HLQPlEzH4Ww) — Raw caption JSON not fetched
-- [ ] `Dy8BoQMx0G0` | - | - | [Desika Upamanangal- Part 1-Bhagavad Anubhavam- Archavatara Anubhavam - Varnanam](https://www.youtube.com/watch?v=Dy8BoQMx0G0) — Raw caption JSON not fetched
-- [ ] `bLx-7nCWzo8` | - | - | [Kuliraruvi Thiruvaimozhi](https://www.youtube.com/watch?v=bLx-7nCWzo8) — Raw caption JSON not fetched
-- [ ] `_9Eq7JCTaRs` | - | - | [Devaguru60](https://www.youtube.com/watch?v=_9Eq7JCTaRs) — Raw caption JSON not fetched
-- [ ] `UZnS2BgdcPM` | - | - | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=UZnS2BgdcPM) — Raw caption JSON not fetched
-- [ ] `K1zcrkknF6o` | - | - | [श्री तेवगुरु – 60 | शिष्यर्गळ् अनुभवम् | Sishyas Anubhavam](https://www.youtube.com/watch?v=K1zcrkknF6o) — Raw caption JSON not fetched
-- [ ] `hXcQdnLbrmM` | - | - | [Stotra Ratnam - Aakinchanyam](https://www.youtube.com/watch?v=hXcQdnLbrmM) — Raw caption JSON not fetched
-- [ ] `WCAMtiwM5Y4` | - | - | [Purusha Suktam](https://www.youtube.com/watch?v=WCAMtiwM5Y4) — Raw caption JSON not fetched
-- [ ] `DzY0OCFHOI8` | - | - | [Atmavin Kannadi](https://www.youtube.com/watch?v=DzY0OCFHOI8) — Raw caption JSON not fetched
-- [ ] `ck7eJZ7daMs` | - | - | [DeivaNayagan](https://www.youtube.com/watch?v=ck7eJZ7daMs) — Raw caption JSON not fetched
-- [ ] `jFlfKTg5Z-o` | - | - | [Bhakta Lakshanam](https://www.youtube.com/watch?v=jFlfKTg5Z-o) — Raw caption JSON not fetched
-- [ ] `UuWr0bt3Ek4` | - | - | [Kriya Yogam](https://www.youtube.com/watch?v=UuWr0bt3Ek4) — Raw caption JSON not fetched
-- [ ] `R5x2lpnhBjE` | - | - | [Thalai Vanangudhal](https://www.youtube.com/watch?v=R5x2lpnhBjE) — Raw caption JSON not fetched
-- [ ] `GYvuOHX6nbo` | - | - | [Thaayar Avataaram](https://www.youtube.com/watch?v=GYvuOHX6nbo) — Raw caption JSON not fetched
-- [ ] `OMNSsyenkHo` | - | - | [Acharya Sambandam](https://www.youtube.com/watch?v=OMNSsyenkHo) — Raw caption JSON not fetched
-- [ ] `wSPEVwiBNsM` | - | - | [Thiruvaimozhi 5-10 Gnanam  & Shreyas](https://www.youtube.com/watch?v=wSPEVwiBNsM) — Raw caption JSON not fetched
-- [ ] `ZX8TzJy11-4` | - | - | [Thiruvaimozhi - Payilum Sudaroli  Guna Rasikargal](https://www.youtube.com/watch?v=ZX8TzJy11-4) — Raw caption JSON not fetched
-- [ ] `cFJjWtAtfw4` | - | - | [Thiruvaimozhi  - Emperuman Sulaban](https://www.youtube.com/watch?v=cFJjWtAtfw4) — Raw caption JSON not fetched
-- [ ] `yfLNYStIIco` | - | - | [Thiruvaimozhi  - Emperumanai Stotram Seidhal](https://www.youtube.com/watch?v=yfLNYStIIco) — Raw caption JSON not fetched
-- [ ] `-dqouC8DGzo` | - | - | [Thiruvaimozhi  - Parama Bhogyam](https://www.youtube.com/watch?v=-dqouC8DGzo) — Raw caption JSON not fetched
-- [ ] `ii-I0pzYY6w` | - | - | [Thiruvaimozhi  Moksha Anandam](https://www.youtube.com/watch?v=ii-I0pzYY6w) — Raw caption JSON not fetched
-- [ ] `ec3UeLfUhLs` | - | - | [Thiruvaimozhi - Azhvar Arul](https://www.youtube.com/watch?v=ec3UeLfUhLs) — Raw caption JSON not fetched
-- [ ] `vJxKj_evrUU` | - | - | [Thiruvaimozhi  - Vaakkugalin  Saram](https://www.youtube.com/watch?v=vJxKj_evrUU) — Raw caption JSON not fetched
-- [ ] `Lvu6H5QGjTg` | - | - | [Periya Thiruvandadhi Swami Nammazhvar Upadesam](https://www.youtube.com/watch?v=Lvu6H5QGjTg) — Raw caption JSON not fetched
-- [ ] `HwrnNhVxtD4` | - | - | [Periya Thiruvandadhi- Swami Nammazhvar](https://www.youtube.com/watch?v=HwrnNhVxtD4) — Raw caption JSON not fetched
-- [ ] `TneWtuTtUQE` | - | - | [Swami Nammazhvar - Bharatazhvan Nilai](https://www.youtube.com/watch?v=TneWtuTtUQE) — Raw caption JSON not fetched
-- [ ] `X5sKdE0fKM8` | - | - | [Thiruviruttam - Swami Nammazhvar](https://www.youtube.com/watch?v=X5sKdE0fKM8) — Raw caption JSON not fetched
-- [ ] `iugPZjwHBAw` | - | - | [Bhagavatha  Seshatvam  Parama Prapyam Prarthanai  Swami Nammazhvarin Thiruvaimozhi 8-10](https://www.youtube.com/watch?v=iugPZjwHBAw) — Raw caption JSON not fetched
-- [ ] `knSiJtjJpnk` | - | - | [Bhagavatha Sahavasam - Swami Nammazhvarin Thiruvaimozhi 8-10](https://www.youtube.com/watch?v=knSiJtjJpnk) — Raw caption JSON not fetched
-- [ ] `kjKevCV7S0M` | - | - | [Swami Nammazhvarin Thiruvaimozhi 8-10  Enna kurai namakku](https://www.youtube.com/watch?v=kjKevCV7S0M) — Raw caption JSON not fetched
-- [ ] `-Os8Umbrftk` | - | - | [Swami Nammazhvarin Thiruvaimozhi 8-10 Bhagavatha Seshatvam Pasuram 1-3](https://www.youtube.com/watch?v=-Os8Umbrftk) — Raw caption JSON not fetched
-- [ ] `pohW21-XBdk` | - | - | [Sri Bashyakarar Prarthanai](https://www.youtube.com/watch?v=pohW21-XBdk) — Raw caption JSON not fetched
-- [ ] `vqYtFj6m5B8` | - | - | [Sri Ramanuja Nootrandhadhi 74 & 75](https://www.youtube.com/watch?v=vqYtFj6m5B8) — Raw caption JSON not fetched
-- [ ] `4z9wl2RBYqY` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 71 72 & 73](https://www.youtube.com/watch?v=4z9wl2RBYqY) — Raw caption JSON not fetched
-- [ ] `7xuUNzlTbCA` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  74 & 75](https://www.youtube.com/watch?v=7xuUNzlTbCA) — Raw caption JSON not fetched
-- [ ] `yl6aHLNb4g4` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 69 & 70](https://www.youtube.com/watch?v=yl6aHLNb4g4) — Raw caption JSON not fetched
-- [ ] `wzu_QzfePUY` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  66 67 & 68](https://www.youtube.com/watch?v=wzu_QzfePUY) — Raw caption JSON not fetched
-- [ ] `2aNNDz7B5Ms` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 64 & 65](https://www.youtube.com/watch?v=2aNNDz7B5Ms) — Raw caption JSON not fetched
-- [ ] `tFj3ArOaXu0` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  61 62 & 63](https://www.youtube.com/watch?v=tFj3ArOaXu0) — Raw caption JSON not fetched
-- [ ] `TSk1MSY2Zgg` | - | - | [Sri Ramanuja Nootrandhadhi Paasuram 59&60](https://www.youtube.com/watch?v=TSk1MSY2Zgg) — Raw caption JSON not fetched
-- [ ] `_sZQ-sTKoHo` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 56 57 & 58](https://www.youtube.com/watch?v=_sZQ-sTKoHo) — Raw caption JSON not fetched
-- [ ] `MkVyPe6IlDI` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  54 & 55](https://www.youtube.com/watch?v=MkVyPe6IlDI) — Raw caption JSON not fetched
-- [ ] `VrzvUWoL9gY` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  52 & 53](https://www.youtube.com/watch?v=VrzvUWoL9gY) — Raw caption JSON not fetched
-- [ ] `RlZSNejb3TM` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  50 & 51](https://www.youtube.com/watch?v=RlZSNejb3TM) — Raw caption JSON not fetched
-- [ ] `WRf-BkKVkCc` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram  48 & 49](https://www.youtube.com/watch?v=WRf-BkKVkCc) — Raw caption JSON not fetched
-- [ ] `a78yxnvJ5z8` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 45, 46 & 47](https://www.youtube.com/watch?v=a78yxnvJ5z8) — Raw caption JSON not fetched
-- [ ] `YWFmoaCaqNo` | - | - | [Sri Ramanuja Nootrandhadhi Pasuram 43 & 44](https://www.youtube.com/watch?v=YWFmoaCaqNo) — Raw caption JSON not fetched
-- [ ] `N9iu-Sm7Pcc` | - | - | [Divya Desa Vaasam](https://www.youtube.com/watch?v=N9iu-Sm7Pcc) — Raw caption JSON not fetched
-- [ ] `1Ic0Kzs7aWQ` | - | - | [Srimad Ramayanam- Shravanam](https://www.youtube.com/watch?v=1Ic0Kzs7aWQ) — Raw caption JSON not fetched
-- [ ] `Lx2a-JDgq2c` | - | - | [Srirangam Brahmothsavam Arangan Porappadu](https://www.youtube.com/watch?v=Lx2a-JDgq2c) — Raw caption JSON not fetched
-- [ ] `e3h895BRbeg` | - | - | [Dasaratha Raman - Srimad Ramayanam](https://www.youtube.com/watch?v=e3h895BRbeg) — Raw caption JSON not fetched
-- [ ] `mSO8kP8fdOs` | - | - | [Sri Rama Navami Utsavam - Karuna Kakuththan](https://www.youtube.com/watch?v=mSO8kP8fdOs) — Raw caption JSON not fetched
-- [ ] `dbLjaGdcDSY` | - | - | [Sri Rama Navami Utsavam Srimad Ramayanam - Saranagathi Vedam](https://www.youtube.com/watch?v=dbLjaGdcDSY) — Raw caption JSON not fetched
-- [ ] `dqntd73C3mg` | - | - | [Swamy Desikan Varthai Vaibhavangal (Kavya Grantam) Hamsa Sandesam Sri Sita Raman](https://www.youtube.com/watch?v=dqntd73C3mg) — Raw caption JSON not fetched
-- [ ] `hkAXNdmHp-s` | - | - | [Arangan Thiru Avataaram - Perumalin Vaakum Seyalum](https://www.youtube.com/watch?v=hkAXNdmHp-s) — Raw caption JSON not fetched
-- [ ] `bz-wLQYycsM` | - | - | [Arangan Thiru Avataaram Aranganin Abhaya Mudraiyin Arthangal](https://www.youtube.com/watch?v=bz-wLQYycsM) — Raw caption JSON not fetched
-- [ ] `cuEoBCHEaDk` | - | - | [Arangan Thiru Avataaram -  Aranganin Abhaya Mudrai](https://www.youtube.com/watch?v=cuEoBCHEaDk) — Raw caption JSON not fetched
-- [ ] `tNGQbbRB4ho` | - | - | [Arangan Thiru Avataram Adaikkalamum Abhayamum](https://www.youtube.com/watch?v=tNGQbbRB4ho) — Raw caption JSON not fetched
-
 ## Too short / stub caption (1)
 
 - [ ] `vMmXnpABTa4` | - | - | [Veda Parayanam - Navalpakkam Sri U Ve Varadacharyar Swamy Shatamanam](https://www.youtube.com/watch?v=vMmXnpABTa4) — ta: only 3 real words
 
-## Transcripts disabled on YouTube (3)
+## Transcripts disabled on YouTube (4)
 
 - [ ] `oaVYJ315g_s` | - | 1:17:46 | [Ahalya saapa Vimochanam / अहल्या साब विमोचनम्॥](https://www.youtube.com/watch?v=oaVYJ315g_s) — TranscriptsDisabled
+- [ ] `_9Eq7JCTaRs` | - | 5:01 | [Devaguru60](https://www.youtube.com/watch?v=_9Eq7JCTaRs) — TranscriptsDisabled
 - [ ] `F1TQNeun5M4` | - | - | [Navalpakkam Sri U Ve Varadacharyar Swamy Shatamana Utsavam](https://www.youtube.com/watch?v=F1TQNeun5M4) — TranscriptsDisabled
 - [ ] `F-taRa-_GwU` | - | - | [Brahmanam Parayanam -Navalpakkam Sri U Ve Varadacharyar Swamy Shatamanam](https://www.youtube.com/watch?v=F-taRa-_GwU) — TranscriptsDisabled
 
